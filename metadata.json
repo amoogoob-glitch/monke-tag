@@ -1,0 +1,6 @@
+{
+  "name": "MonkeTag Web",
+  "description": "Jogo 3D em primeira pessoa inspirado em Gorilla Tag com suporte a PC (Mouse) e VR Box (Cardboard + Rastreamento de Mãos), Bots e Multiplayer P2P.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
